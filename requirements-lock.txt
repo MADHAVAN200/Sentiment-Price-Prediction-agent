@@ -1,0 +1,22 @@
+# Tested direct dependency versions (Python 3.11). Transitive dependencies resolved by pip.
+apify-client==3.6.0
+exa-py==2.30.0
+yfinance==1.8.0
+pandas==2.2.1
+numpy==1.26.4
+scikit-learn==1.5.1
+xgboost==3.2.0
+lightgbm==4.6.0
+scipy==1.12.0
+pydantic==2.13.4
+pydantic-settings==2.10.1
+python-dotenv==1.0.1
+beautifulsoup4==4.12.3
+requests==2.32.4
+matplotlib==3.11.1
+seaborn==0.13.2
+plotly==6.2.0
+rich==13.7.1
+tabulate==0.10.0
+pytest==8.4.1
+exchange-calendars==4.13.4
